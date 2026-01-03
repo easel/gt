@@ -1,4 +1,29 @@
 {
   "version": 1,
-  "rigs": {}
+  "rigs": {
+    "7thsense": {
+      "git_url": "https://github.com/telepathdata/7thsense.git",
+      "added_at": "2026-01-02T23:20:12.299712844-05:00",
+      "beads": {
+        "repo": "",
+        "prefix": "7t"
+      }
+    },
+    "gastown": {
+      "git_url": "https://github.com/easel/gastown.git",
+      "added_at": "2026-01-02T23:21:39.263260439-05:00",
+      "beads": {
+        "repo": "",
+        "prefix": "ga"
+      }
+    },
+    "pulseflow": {
+      "git_url": "https://github.com/focuseddiversity/synaptiq-hc-pulseflow.git",
+      "added_at": "2026-01-02T23:22:56.799756004-05:00",
+      "beads": {
+        "repo": "",
+        "prefix": "pu"
+      }
+    }
+  }
 }
